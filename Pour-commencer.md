@@ -6,8 +6,10 @@
   * soit [Docker](https://docs.docker.com/get-docker/) 
 
 ## Récupérer le site web et son thème
-
-`git clone --recurse-submodules https://github.com/darktable-fr/darktable-fr.git`
+Créer un [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) du projet sur votre compte utilisateur Github et ensuite le récupérer comme ceci :
+```bash
+git clone --recurse-submodules https://github.com/MON_COMPTE_GITHUB/darktable-fr.git
+```
 
 ## Démarrer le site en local
 ### Soit avec Hugo
