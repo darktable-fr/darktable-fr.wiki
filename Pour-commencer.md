@@ -1,9 +1,9 @@
 ## Prérequis
 
 * Installer [Git](https://git-scm.com/downloads)
-* Installer soit : 
-  * [Hugo](https://gohugo.io/getting-started/installing/)
-  * [Docker](https://docs.docker.com/get-docker/) 
+* Installer : 
+  * soit [Hugo](https://gohugo.io/getting-started/installing/)
+  * soit [Docker](https://docs.docker.com/get-docker/) 
 
 ## Récupérer le site web et son thème
 
