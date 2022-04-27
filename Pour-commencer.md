@@ -16,7 +16,7 @@ git clone --recurse-submodules https://github.com/MON_COMPTE_GITHUB/darktable-fr
 ```bash
 cd darktable-fr
 npm install
-hugo serve -D
+hugo server -D
 ```
 Dans votre navigateur internet, aller à l'adresse http://localhost:1313/
 
