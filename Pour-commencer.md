@@ -2,7 +2,7 @@
 
 * Installer [Git](https://git-scm.com/downloads)
 * Installer : 
-  * soit [Hugo](https://gohugo.io/getting-started/installing/)
+  * soit [Hugo](https://gohugo.io/getting-started/installing/) et [Node.js v16](https://nodejs.org/en/download/)
   * soit [Docker](https://docs.docker.com/get-docker/) 
 
 ## Récupérer le site web et son thème
