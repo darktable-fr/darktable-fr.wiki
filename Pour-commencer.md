@@ -15,6 +15,7 @@ git clone --recurse-submodules https://github.com/MON_COMPTE_GITHUB/darktable-fr
 ### Soit avec Hugo
 ```bash
 cd darktable-fr
+hugo mod npm pack
 npm install
 hugo server -D
 ```
